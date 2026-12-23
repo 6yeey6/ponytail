@@ -54,7 +54,7 @@
   <a href="https://ponytail.dev/soon"><img src="assets/waitlist-banner.png" alt="Something's coming, join the waitlist" width="760"></a>
 </p>
 
-## Already built with Ponytail
+## Already built with Ponytail1
 
 <a href="https://theretriever.app">
   <picture>
